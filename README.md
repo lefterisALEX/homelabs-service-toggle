@@ -39,5 +39,5 @@ Responses are JSON, e.g. `{"name":"metabase-app","action":"start","state":"runni
 
 ## Build
 
-Published to GHCR as `ghcr.io/lefterisALEX/homelabs-service-toggle` by the
+Published to GHCR as `ghcr.io/lefterisalex/homelabs/service-toggle` by the
 `build` GitHub Action on push to `main`.

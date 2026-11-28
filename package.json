@@ -1,0 +1,13 @@
+{
+  "name": "service-toggle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny authenticated HTTP service to start/stop an allow-list of Docker containers",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
